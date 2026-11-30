@@ -12,7 +12,7 @@ I am continuously working to improve my knowledge and grow as a future IT profes
 
 - **BS Computer Science**
   *New Era University*
-  *2028 – Present*
+  *2025 – Present*
 
 ---
 
@@ -26,21 +26,24 @@ I am continuously working to improve my knowledge and grow as a future IT profes
 
 ---
 
-## 🛠️ Technologies & Tools
+## 📜 Certification
 
-- HTML
-- CSS
-- Java
-- SQL
-- Git and GitHub
+[**Oracle Cloud Infrastructure Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=EAF694E4AF10D22EC77D0A2D6A7882FC3A62F34BA23EE7A37BCF32F059CEBBCB)
+
+[**Oracle AI Database Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F4D25A95012510592D3753F6ADEC9E6C74EB96D096E65F1B7AD9E87C9E74DDDB)
+
+[**Oracle Cloud Infrastructure AI Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=6B4F20E0DD96ACB433F79ED5205EA935333715779108C928FCB81180B96F5699)
+
+[SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/e9f288d178ee4559b8d7a843597f064d#)
+
+## 🛠️ Skill Sets
+
+**Programming:** Java, JavaScript  
+**Databases:** IBM DB2 Cloud  
+**Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
+
+## 📫 You May Reach Me At
+**Email:** [juandelacruz@gmail.com](mailto:juandelacruz@gmail.com)
 
 ---
-
-
-## 📫 Connect With Me
-
-- **GitHub:** [@Veilskie](https://github.com/Veilskie)
-
----
-
 *Thanks for visiting my GitHub repository!*
