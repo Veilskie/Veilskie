@@ -38,7 +38,7 @@ I am continuously working to improve my knowledge and grow as a future IT profes
 
 ## 🛠️ Skill Sets
 
-**Programming:** Java, JavaScript  
+**Programming:** Java, SQL 
 **Databases:** IBM DB2 Cloud  
 **Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
 
