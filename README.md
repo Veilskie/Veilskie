@@ -43,7 +43,7 @@ I am continuously working to improve my knowledge and grow as a future IT profes
 **Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
 
 ## 📫 You May Reach Me At
-**Email:** [juandelacruz@gmail.com](mailto:juandelacruz@gmail.com)
+**Email:** [juandelacruz@gmail.com](mailto:veil.delacruz123@gmail.com)
 
 ---
 *Thanks for visiting my GitHub repository!*
