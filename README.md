@@ -42,8 +42,8 @@ I am continuously working to improve my knowledge and grow as a future IT profes
 **Databases:** IBM DB2 Cloud  
 **Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
 
-## 📫 You May Reach Me At
-**Email:** [juandelacruz@gmail.com](mailto:veil.delacruz123@gmail.com)
+📫 You May Reach Me At
+Email: veil.delacruz123@gmail.com
 
 ---
 *Thanks for visiting my GitHub repository!*
